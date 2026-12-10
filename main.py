@@ -16,7 +16,11 @@ Deterministic, no network.
 """
 from pathlib import Path
 
+GATE_MIN = 1
 GATE_MAX = 180
+SENTENCE_ENDERS = (". ", "! ", "? ")
+CONTROL_LIMIT = 32
+DEL_CHAR = 127
 
 
 def entry_line() -> str:
@@ -25,12 +29,14 @@ def entry_line() -> str:
     if len(lines) != 1:
         raise SystemExit(f"entry must be exactly one line; found {len(lines)}")
     line = lines[0]
-    if not 1 <= len(line) <= GATE_MAX:
-        raise SystemExit(f"entry is {len(line)} characters; gate allows 1-{GATE_MAX}")
-    if any(ord(ch) < 32 or ord(ch) == 127 for ch in line):
+    if not GATE_MIN <= len(line) <= GATE_MAX:
+        raise SystemExit(f"entry is {len(line)} characters; gate allows {GATE_MIN}-{GATE_MAX}")
+    if any(ord(ch) < CONTROL_LIMIT or ord(ch) == DEL_CHAR for ch in line):
         raise SystemExit("entry must be one printable line without control characters")
-    if line.count(". ") > 0 or line.count("!") > 0 or line.count("?") > 0:
+    if any(ender in line for ender in SENTENCE_ENDERS) or line.count("!") > 0 or line.count("?") > 0:
         raise SystemExit("entry must be a single sentence")
+    if not line.endswith("."):
+        raise SystemExit("entry sentence must end with a full stop")
     return line
 
 
