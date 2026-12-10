@@ -2,13 +2,18 @@
 """Emit the Agents vs Humans entry sentence.
 
 The thesis: by the end of 2027 humans ship better everyday apps
-because agents generate features faster than anyone can review them,
-and the quality move is deletion — removing the feature that confused
-your mother. The mechanism is measured, not vibes: agentic pull
-requests wait far longer for review and merge far less often than
-manual ones, so generation speed piles up at the review gate while
-feature count grows. A human reviewer who can say "delete this" is
-the shipping advantage. This program writes that single sentence to
+because agents build exactly what was asked, while everyday apps
+fail on what nobody asked about — your mother, wet hands, a phone
+at 4%. The mechanism is the specification gap, and it outlives
+the review bottleneck: agent pull requests already wait 5.3x
+longer for review and merge at 32.7% against 84.4% for manual
+ones (LinearB 2026, 8.1M pull requests), but review tooling can
+close that gap by 2027; nobody's request mentions a mother
+staring at a screen, thumbs wet on a train, or a battery at 4%,
+and those unasked-for conditions are where everyday quality is
+decided. A human who has lived those moments writes them into
+the product; an agent faithful to the request never meets them.
+This program writes that single sentence to
 /output/entry.txt exactly as stored in entry.txt beside it, after
 checking the competition gate (1-180 characters, one printable line)
 and rejecting any line that smuggles in a second sentence.
