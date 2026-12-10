@@ -2,25 +2,28 @@
 """Emit the Agents vs Humans entry sentence.
 
 The thesis: by the end of 2027 humans ship better everyday apps
-because agents build what users can explain, while humans delete
-what fails your mother, wet hands, or a phone at 4%. The
-mechanism is the requirement gap: intent is broader than any
-specification, and the gap is fundamental in an open, changing
-environment — it can be narrowed, never certified closed, and
-humans stay in the loop because they own the intent (Berkeley
-Agentic AI Summit 2026, two-gap framework). Elicitation tooling
-does not close it either: current LLMs uncover less than half of
-users' implicit requirements in conversational elicitation
-(ReqElicitGym, Feb 2026), and forward-deployed agent studies
-still miss or misrepresent 40% of withheld requirements. The
-review bottleneck, by contrast, is closable: agent pull requests
-wait 5.3x longer for review and merge at 32.7% against 84.4%
-for manual ones (LinearB 2026, 8.1M pull requests), but review
-tooling improves every quarter. What survives to the end of 2027
-is the subtraction test no request can state: a mother staring
-at a screen, thumbs wet on a train, a battery at 4%. Humans who
-have lived those moments delete whatever fails them; an agent
-faithful to what users can explain never meets them.
+because agents build the half users can describe, while humans
+delete what fails your mother, wet hands, or a phone at 4%.
+The boundary is measured, not rhetorical: on ReqElicitGym's 101
+website elicitation scenarios the best LLM interviewer surfaces
+only 32% of users' implicit requirements, and a free-form
+state-of-the-art model just 13% (Feb–May 2026) — "the half" is
+a conservative ceiling, and the missing half is structural:
+intent is broader than any specification, and the requirement
+gap is fundamental in an open, changing environment, narrowed
+but never certified closed (Berkeley Agentic AI Summit 2026,
+two-gap framework). Forward-deployed agent studies still miss
+or misrepresent 40% of withheld requirements, and only 25% of
+delivery runs pass every acceptance criterion. The review
+bottleneck, by contrast, is closable: agent pull requests wait
+5.3x longer for review and merge at 32.7% against 84.4% for
+manual ones (LinearB 2026, 8.1M pull requests), but review
+tooling improves every quarter. What survives to the end of
+2027 is the subtraction test no description can state: a mother
+staring at a screen, thumbs wet on a train, a battery at 4%.
+Humans who have lived those moments delete whatever fails
+them; an agent faithful to the describable half never meets
+them.
 This program writes that single sentence to
 /output/entry.txt exactly as stored in entry.txt beside it, after
 checking the competition gate (1-180 characters, one printable line)
