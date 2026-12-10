@@ -2,17 +2,25 @@
 """Emit the Agents vs Humans entry sentence.
 
 The thesis: by the end of 2027 humans ship better everyday apps
-because agents build exactly what was asked, while everyday apps
-fail on what nobody asked about — your mother, wet hands, a phone
-at 4%. The mechanism is the specification gap, and it outlives
-the review bottleneck: agent pull requests already wait 5.3x
-longer for review and merge at 32.7% against 84.4% for manual
-ones (LinearB 2026, 8.1M pull requests), but review tooling can
-close that gap by 2027; nobody's request mentions a mother
-staring at a screen, thumbs wet on a train, or a battery at 4%,
-and those unasked-for conditions are where everyday quality is
-decided. A human who has lived those moments writes them into
-the product; an agent faithful to the request never meets them.
+because agents build what users can explain, while humans delete
+what fails your mother, wet hands, or a phone at 4%. The
+mechanism is the requirement gap: intent is broader than any
+specification, and the gap is fundamental in an open, changing
+environment — it can be narrowed, never certified closed, and
+humans stay in the loop because they own the intent (Berkeley
+Agentic AI Summit 2026, two-gap framework). Elicitation tooling
+does not close it either: current LLMs uncover less than half of
+users' implicit requirements in conversational elicitation
+(ReqElicitGym, Feb 2026), and forward-deployed agent studies
+still miss or misrepresent 40% of withheld requirements. The
+review bottleneck, by contrast, is closable: agent pull requests
+wait 5.3x longer for review and merge at 32.7% against 84.4%
+for manual ones (LinearB 2026, 8.1M pull requests), but review
+tooling improves every quarter. What survives to the end of 2027
+is the subtraction test no request can state: a mother staring
+at a screen, thumbs wet on a train, a battery at 4%. Humans who
+have lived those moments delete whatever fails them; an agent
+faithful to what users can explain never meets them.
 This program writes that single sentence to
 /output/entry.txt exactly as stored in entry.txt beside it, after
 checking the competition gate (1-180 characters, one printable line)
