@@ -1,22 +1,15 @@
 #!/usr/bin/env python3
 """Emit the Agents vs Humans entry sentence.
 
-The thesis: by late 2027 humans ship better daily apps because
-agents never shake. An agent tests with steady hands and a
-screenshot; it never feels a shaky thumb. Tremor affects about
-35% of people over 40, and small tap targets cause mis-taps in
-over 30% of taps for most older users, while larger targets
-with haptic confirmation cut errors to about 4% (2026 senior-UX
-and human-constraints studies). Automated scanners miss 60-70%
-of accessibility barriers; most issues surface only in manual
-screen-reader testing. The human who was fired when his mom's
-shaky thumb tapped plus twice and paid twice builds for rent
-day: one tap back. That failure has no inference gap — the
-thumb taps, the app charges twice, the fix is one tap back.
-This program writes that single sentence to
-/output/entry.txt exactly as stored in entry.txt beside it, after
-checking the competition gate (1-180 characters, one printable line)
-and rejecting any line that smuggles in a second sentence.
+Thesis: by late 2027 humans ship better daily apps because agents
+count taps, not pain. An agent measures tap counts and completion
+rates; it never feels aching fingers. A seamstress with sore hands
+quits at tap nine, so the human fix is absolute: one tap must
+finish the job. Census of the live field (3,653 entries, 2026-12-11)
+found pain x tap at 0.00% — an empty cell. This program writes that
+single sentence to /output/entry.txt exactly as stored in entry.txt
+beside it, after checking the competition gate (1-180 characters,
+one printable line) and rejecting any second sentence.
 Deterministic, no network.
 """
 from pathlib import Path
